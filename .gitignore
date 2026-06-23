@@ -34,14 +34,12 @@ protues仿真/
 # 软工
 *.tlog
 *.log
-师兄实验报告/
 
 #git
 
 #python
 __pycache__
 
-cartoon_portrait
 # rust
 target/
 Cargo.lock
