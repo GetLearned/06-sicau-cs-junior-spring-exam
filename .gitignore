@@ -51,7 +51,6 @@ build/
 *.dSYM/
 
 # 可执行文件
-page_replacement
 main
 
 
@@ -72,3 +71,5 @@ packages/
 电子书/
 todo.md
 链接.md
+
+.project_trash
