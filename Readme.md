@@ -18,8 +18,8 @@
 如果只需要某门课的资料，可以用 Git 稀疏克隆按目录下载。下面以 `03-操作系统` 为例。
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/GetLearned/06-sicau-junior-spring-exam.git
-cd 06-sicau-junior-spring-exam
+git clone --depth 1 --filter=blob:none --sparse https://github.com/GetLearned/06-sicau-cs-junior-spring-exam.git
+cd 06-sicau-cs-junior-spring-exam
 git sparse-checkout set "03-操作系统"
 ```
 
